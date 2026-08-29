@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://symonbaikov.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://symonbaikov.com/portfolio.html</loc><priority>0.8</priority></url>
-  <url><loc>https://symonbaikov.com/contact.html</loc><priority>0.6</priority></url>
-  <url><loc>https://symonbaikov.com/portfolio/cs2coach.html</loc><priority>0.8</priority></url>
-  <url><loc>https://symonbaikov.com/portfolio/hitexis.html</loc><priority>0.8</priority></url>
-  <url><loc>https://symonbaikov.com/portfolio/holdyou.html</loc><priority>0.8</priority></url>
-  <url><loc>https://symonbaikov.com/portfolio/logika.html</loc><priority>0.8</priority></url>
-  <url><loc>https://symonbaikov.com/product/ui-ux-design.html</loc><priority>0.6</priority></url>
-  <url><loc>https://symonbaikov.com/product/web-design-development.html</loc><priority>0.6</priority></url>
-  <url><loc>https://symonbaikov.com/product/graphic-design.html</loc><priority>0.6</priority></url>
-  <url><loc>https://symonbaikov.com/product/logo-branding.html</loc><priority>0.6</priority></url>
+  <url><loc>https://symonbaikov.com/portfolio/</loc><priority>0.8</priority></url>
+  <url><loc>https://symonbaikov.com/contact/</loc><priority>0.6</priority></url>
+  <url><loc>https://symonbaikov.com/portfolio/cs2coach/</loc><priority>0.8</priority></url>
+  <url><loc>https://symonbaikov.com/portfolio/hitexis/</loc><priority>0.8</priority></url>
+  <url><loc>https://symonbaikov.com/portfolio/holdyou/</loc><priority>0.8</priority></url>
+  <url><loc>https://symonbaikov.com/portfolio/logika/</loc><priority>0.8</priority></url>
+  <url><loc>https://symonbaikov.com/services/full-stack-development/</loc><priority>0.6</priority></url>
+  <url><loc>https://symonbaikov.com/services/infrastructure-devops/</loc><priority>0.6</priority></url>
+  <url><loc>https://symonbaikov.com/services/ai-automation/</loc><priority>0.6</priority></url>
+  <url><loc>https://symonbaikov.com/services/backend-api-architecture/</loc><priority>0.6</priority></url>
 </urlset>
