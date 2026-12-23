@@ -1,0 +1,35 @@
+/* Hand-written fixes on top of the Webflow export. Load after the main stylesheet. */
+
+/* Header navigation */
+.top-menu-wrapper { background: linear-gradient(#000 60%, transparent); }
+.menu-right-wrapper { display: none; } /* empty cart leftover from the template */
+.site-nav { display: flex; gap: 28px; }
+.site-nav a {
+  color: #fff; font-size: 16px; line-height: 1; padding: 12px 0;
+  text-decoration: none; border-bottom: 1px solid transparent;
+}
+.site-nav a:hover, .site-nav a:focus-visible, .site-nav a[aria-current="page"] { border-bottom-color: #fff; }
+
+/* Side gutters: containers had none below their max-width */
+.container, .container-default { padding-left: 20px; padding-right: 20px; }
+
+/* Contact links */
+.contact-links { margin-top: 24px; }
+.contact-links a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Hero: the heading was wider than its column */
+@media screen and (min-width: 992px) and (max-width: 1439px) {
+  .hero-heading.top-heading, .hero-heading-2 { font-size: min(8rem, calc(8.6vw + 14px)); }
+  .hero-paragraph-wrapper { padding-left: 25px; padding-right: 110px; padding-top: 90px; }
+}
+@media screen and (max-width: 991px) {
+  .hero-section .grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-heading.top-heading, .hero-heading-2 { font-size: min(6rem, 15vw); }
+}
+@media screen and (max-width: 479px) {
+  /* The export put DEVELOPER above FULLSTACK on phones */
+  .hero-section .grid { display: flex; flex-direction: column; }
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: 14px; }
+  .top-menu-wrapper .main-logo { width: 104px; }
+}
