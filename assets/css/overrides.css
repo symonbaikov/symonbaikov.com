@@ -1,7 +1,7 @@
 /* Hand-written fixes on top of the Webflow export. Load after the main stylesheet. */
 
 /* Header navigation */
-.top-menu-wrapper { background: linear-gradient(#000 60%, transparent); }
+.top-menu-wrapper { background: #000; }
 .menu-right-wrapper { display: none; } /* empty cart leftover from the template */
 .site-nav { display: flex; gap: 28px; }
 .site-nav a {
@@ -48,3 +48,12 @@
 
 /* Scroll animations push elements past the right edge; clip (not hidden) keeps sticky working */
 html, body { overflow-x: clip; }
+
+/* Header background spans the full viewport; its content stays within 1400px */
+@media screen and (min-width: 1401px) {
+  .top-menu-wrapper {
+    max-width: none;
+    padding-left: calc((100% - 1400px) / 2 + 25px);
+    padding-right: calc((100% - 1400px) / 2 + 25px);
+  }
+}
