@@ -33,3 +33,18 @@
   .site-nav a { font-size: 14px; }
   .top-menu-wrapper .main-logo { width: 104px; }
 }
+
+/* Client reviews on the home page */
+.reviews-section { position: relative; z-index: 10; background: #000; padding: 100px 0; }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 50px; }
+.review { margin: 0; border-top: 1px solid #918c8c; padding-top: 24px; }
+.review blockquote { margin: 0; padding: 0; border: 0; font-size: 20px; line-height: 1.5; }
+.review figcaption { margin-top: 20px; font-size: 16px; line-height: 1.5; text-align: left; }
+.review figcaption span { display: block; color: #b5b5b5; }
+.reviews-source { margin-top: 40px; font-size: 16px; line-height: 1.5; }
+.reviews-source a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+@media screen and (max-width: 767px) { .reviews-grid { grid-template-columns: 1fr; } .reviews-section { padding: 70px 0; } }
+.review blockquote { background: transparent; color: #fff; }
+
+/* Scroll animations push elements past the right edge; clip (not hidden) keeps sticky working */
+html, body { overflow-x: clip; }
